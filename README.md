@@ -2,7 +2,7 @@
 
 # 🎙️ VoiceAid AI – Voice-Based Rural Information Assistant
 
-🔗 **GitHub Link:** *(add your repo link here)*
+🔗 **GitHub Link:** * https://github.com/Utsav07-hub/VOICEAID-ai-voice-based-assistant-for-rural-users.git*
 
 ## 📌 Overview
 
